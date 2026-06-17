@@ -1,0 +1,12 @@
+com\freshsnap\mapper\package-info.class
+com\freshsnap\repository\package-info.class
+com\freshsnap\security\package-info.class
+com\freshsnap\config\package-info.class
+com\freshsnap\exception\package-info.class
+com\freshsnap\FreshSnapApplication.class
+com\freshsnap\dto\package-info.class
+com\freshsnap\constants\package-info.class
+com\freshsnap\entity\package-info.class
+com\freshsnap\controller\package-info.class
+com\freshsnap\util\package-info.class
+com\freshsnap\service\package-info.class
